@@ -1,0 +1,16 @@
+<Window x:Class="EmployeeManagement.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="⚡ Employee Manager"
+        Height="640"
+        Width="1060"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource BrushBgDark}"
+        BorderThickness="0"
+        FontFamily="Segoe UI">
+
+    <Grid Background="{StaticResource BrushBgDark}">
+        <ContentControl Content="{Binding CurrentView}" />
+    </Grid>
+
+</Window>

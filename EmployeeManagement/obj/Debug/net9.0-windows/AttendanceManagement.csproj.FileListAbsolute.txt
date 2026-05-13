@@ -1,0 +1,439 @@
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.exe
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\appsettings.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.deps.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.runtimeconfig.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Core.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Identity.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Dapper.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.ClientModel.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.Memory.Data.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Json.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Domain.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Framework.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Domain.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\bin\Debug\net9.0-windows\Framework.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.AssemblyReference.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.baml
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.baml
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.baml
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.g.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.g.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\App.g.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.lref
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\App.baml
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.g.resources
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfoInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfo.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.CoreCompileInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\Attendan.47355880.Up2Date
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\refint\AttendanceManagement.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.genruntimeconfig.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\ref\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.lref
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.g.resources
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Attendan.47355880.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\refint\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\ref\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.lref
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.g.resources
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Attendan.47355880.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\refint\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\ref\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.lref
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.baml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.g.resources
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\Attendan.47355880.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\refint\AttendanceManagement.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceManagement\obj\Debug\net9.0-windows\ref\AttendanceManagement.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.exe
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\appsettings.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.deps.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.runtimeconfig.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\AttendanceManagement.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Core.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Azure.Identity.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Dapper.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.ClientModel.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Memory.Data.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\System.Text.Json.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Domain.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\bin\Debug\net9.0-windows\Framework.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.AssemblyReference.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.baml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.baml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.baml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\AddAttendanceView.g.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\HomeView.g.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Views\MainWindow.g.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.g.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement_MarkupCompile.lref
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\App.baml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.g.resources
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfoInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.AssemblyInfo.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.csproj.CoreCompileInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.sourcelink.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\Attendan.47355880.Up2Date
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\refint\AttendanceManagement.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\AttendanceManagement.genruntimeconfig.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceManagement\obj\Debug\net9.0-windows\ref\AttendanceManagement.dll

@@ -1,0 +1,82 @@
+@page "/employee"
+@rendermode InteractiveServer
+@using EmployeeModel = Domain.Models.Employee
+@using Framework.Services
+@inject IEmployeeService EmployeeService
+@inject NavigationManager Navigation
+@inject IJSRuntime JS
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Employees</h3>
+
+<div class="mb-2">
+    <input class="form-control d-inline-block w-50" @bind="searchText" placeholder="Search..." />
+    <button class="btn btn-sm btn-primary ms-2" @onclick="SearchAsync">Search</button>
+    <a class="btn btn-sm btn-success ms-2" href="/add_employee">Add Employee</a>
+    <button class="btn btn-sm btn-info ms-2" @onclick="LoadAsync">Refresh</button>
+</div>
+
+<p>Total Records: @list.Count</p>
+
+<table class="table table-sm">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Position</th>
+            <th>Salary</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in list)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.FirstName</td>
+                <td>@item.LastName</td>
+                <td>@item.Position</td>
+                <td>@item.Salary?.ToString("C")</td>
+                <td>
+                    <a class="btn btn-sm btn-primary me-1" href="@($"/edit_employee/{item.Id}")">Edit</a>
+                    <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(item.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    List<EmployeeModel> list = new();
+    string searchText = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadAsync();
+    }
+
+    async Task LoadAsync()
+    {
+        list = (await Task.Run(() => EmployeeService.GetAll())).ToList();
+        StateHasChanged();
+    }
+
+    async Task SearchAsync()
+    {
+        list = (await Task.Run(() => EmployeeService.Search(searchText))).ToList();
+        StateHasChanged();
+    }
+
+    async Task ConfirmDelete(int? id)
+    {
+        if (id == null) return;
+
+        var ok = await JS.InvokeAsync<bool>("confirm", $"Delete record #{id}?");
+        if (!ok) return;
+
+        await Task.Run(() => EmployeeService.Remove(id.Value));
+        await LoadAsync();
+    }
+}

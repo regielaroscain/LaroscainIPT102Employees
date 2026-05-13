@@ -1,0 +1,48 @@
+D:\EulaticIPT102\BendoySolutionIPT102\Data\bin\Debug\Data.dacpac
+D:\EulaticIPT102\BendoySolutionIPT102\Data\bin\Debug\Data.dll
+D:\EulaticIPT102\BendoySolutionIPT102\Data\bin\Debug\Data.pdb
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\Model.xml
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\refactor.xml
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\postdeploy.sql
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\predeploy.sql
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\Data.dll
+D:\EulaticIPT102\BendoySolutionIPT102\Data\obj\Debug\Data.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\bin\Debug\Data.dacpac
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\bin\Debug\Data.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\bin\Debug\Data.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\obj\Debug\Data.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Data\obj\Debug\Data.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\bin\Debug\Data.dacpac
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\bin\Debug\Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\bin\Debug\Data.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\obj\Debug\Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Data\obj\Debug\Data.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\bin\Debug\Data.dacpac
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\bin\Debug\Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\bin\Debug\Data.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\obj\Debug\Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Data\obj\Debug\Data.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\bin\Debug\Data.dacpac
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\bin\Debug\Data.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\bin\Debug\Data.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\Model.xml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\refactor.xml
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\postdeploy.sql
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\predeploy.sql
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\Data.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Data\obj\Debug\Data.pdb
+D:\Database\LaroscainEmployeeSolution\Data\bin\Debug\Data.dacpac
+D:\Database\LaroscainEmployeeSolution\Data\bin\Debug\Data.dll
+D:\Database\LaroscainEmployeeSolution\Data\bin\Debug\Data.pdb
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\Data.sqlproj.AssemblyReference.cache
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\Model.xml
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\refactor.xml
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\postdeploy.sql
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\predeploy.sql
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\Data.dll
+D:\Database\LaroscainEmployeeSolution\Data\obj\Debug\Data.pdb

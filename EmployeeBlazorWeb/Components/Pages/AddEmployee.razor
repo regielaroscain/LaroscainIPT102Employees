@@ -1,0 +1,81 @@
+@page "/add_employee"
+@rendermode InteractiveServer
+@using EmployeeModel = Domain.Models.Employee
+@using Framework.Services
+@inject IEmployeeService EmployeeService
+@inject NavigationManager Navigation
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize]
+
+<h3>Add Employee</h3>
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+<div class="mb-2">
+    <label>First Name</label><br />
+    <InputText class="form-control" @bind-Value="model.FirstName" />
+</div>
+
+<div class="mb-2">
+    <label>Last Name</label><br />
+    <InputText class="form-control" @bind-Value="model.LastName" />
+</div>
+
+<div class="mb-2">
+    <label>Position</label><br />
+    <InputText class="form-control" @bind-Value="model.Position" />
+</div>
+
+<div class="mb-3">
+    <label>Salary</label><br />
+    <InputNumber class="form-control" @bind-Value="model.Salary" />
+</div>
+
+<div>
+    <button class="btn btn-primary" @onclick="SaveAsync" disabled="@isSaving">
+        @(isSaving ? "Saving..." : "Save")
+    </button>
+    <button class="btn btn-secondary ms-2" @onclick="Back" disabled="@isSaving">Back</button>
+</div>
+
+@code {
+    EmployeeModel model = new();
+    bool isSaving = false;
+    string? errorMessage;
+
+    async Task SaveAsync()
+    {
+        if (string.IsNullOrWhiteSpace(model.FirstName) ||
+            string.IsNullOrWhiteSpace(model.LastName))
+        {
+            errorMessage = "First name and last name are required.";
+            return;
+        }
+
+        errorMessage = null;
+        isSaving = true;
+
+        try
+        {
+            await Task.Run(() => EmployeeService.Create(model));
+            Navigation.NavigateTo("/employee", true);
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Save failed: {ex.Message}";
+        }
+        finally
+        {
+            isSaving = false;
+            StateHasChanged();
+        }
+    }
+
+    void Back()
+    {
+        Navigation.NavigateTo("/employee", true);
+    }
+}

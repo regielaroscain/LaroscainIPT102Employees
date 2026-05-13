@@ -1,0 +1,1153 @@
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.Development.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.runtime.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.endpoints.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.exe
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.deps.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.runtimeconfig.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Core.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Identity.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Dapper.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Humanizer.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.ClientModel.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.CodeDom.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.AssemblyReference.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfoInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfo.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.CoreCompileInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\bundle\AttendanceBlazorWeb.styles.css
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\projectbundle\AttendanceBlazorWeb.bundle.scp.css
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\txesejq6bo-khy4lop6wu.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ix5ttc3ach-bqjiyaj88i.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\fx19r8elhb-c2jlpeoesf.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mj0vuee5p5-erw9l3u2r3.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\rk9msbodiz-aexeepp0ev.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\z51k7eppye-d7shbmvgxk.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\psucons2e2-ausgxo2sd3.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ditcb80up5-k8d9w2qqmf.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dwayr3ame7-cosvhxvwiu.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\yqidzor778-ub07r2b239.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3efyenom5x-fvhpjtyr6v.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\wkg65egbtv-b7pk76d08c.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xcf1vgdbnu-fsbi9cje9m.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\r00w7w61d9-rzd6atqjts.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ckfbzfxk0i-ee0r1s7dh0.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\aizslfkhtz-dxx9fxp4il.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\1dnxp78zwf-jd9uben2k1.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\o6lj9ee0cj-khv3u5hwcm.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\lmxrg2c47o-r4e9w2rdcm.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mcwhua74r4-lcd1t2u6c8.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\t0vp9ik4p2-c2oey78nd0.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8ow22bgv02-tdbxkamptv.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\prknn8kbd2-j5mq2jizvt.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8b6c3s2f6z-06098lyss8.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\g9sn8565ol-nvvlpmu67g.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\j4piu0jfh2-s35ty4nyc5.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3wlr06x9mk-pj5nd1wqec.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\uc5tk3rkau-46ein0sx1k.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\p0b1fvyxis-v0zj4ognzu.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\86pxn87rum-37tfw0ft22.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\df4hu44xra-hrwsygsryq.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\6z6s4ghn7c-pk9g2wxc8p.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\r4nje67wde-ft3s53vfgj.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ot1ov7y4v7-6cfz1n2cew.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\au6jrkkq4r-6pdc2jztkx.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vzxnuo6atf-493y06b0oq.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\0y7z7uz0br-iovd86k7lj.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\q0ujyp1533-vr1egmr9el.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\1v5mygvs36-kbrnm935zg.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\tc85tcn5x7-jj8uyg4cgr.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8a9eib6mq3-y7v9cxd14o.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\lsmm0yg4ro-notf2xhcfb.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\nwjlul6bju-h1s4sie4z3.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xwe6hfumbi-63fj8s7r0e.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\rcu8y6xngm-0j3bgjxly4.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\53qob9f124-j8ivdepypp.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\jf1bzf2oof-j8ivdepypp.gz
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.development.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\Attendan.07746122.Up2Date
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\refint\AttendanceBlazorWeb.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.genruntimeconfig.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\AttendanceBlazorWeb\obj\Debug\net9.0\ref\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.runtime.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Humanizer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\bundle\AttendanceBlazorWeb.styles.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\projectbundle\AttendanceBlazorWeb.bundle.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\0l4kn04azx-{0}-khy4lop6wu-khy4lop6wu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pg4aq1t3c6-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pdm4ygya65-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\siy2dqz6tu-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\klt6e5l78m-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cb5nb07v4a-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dbb10hsu97-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\oqdzu4r2ms-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9uk4plabzn-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vi9ez7vjum-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5emqq28acq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\h9xl2jpfab-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\39sy9x9v20-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\t94fz6q053-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xst0z8xm0s-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\feijpohhha-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8mbw3b9x10-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\g7gbw9ac1s-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\qw57i6duh5-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\y6yl01qvol-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\7om3d8xccv-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\os4selj6ti-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9pze1gaspn-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\opw1w8dlk8-{0}-keugtjm085-keugtjm085.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\n520l0omx0-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\m63kgocwhd-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\uqi15rcjlb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dgxvshbmoo-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ebr4ss4p03-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ryf91o587h-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\gzdifnlkqq-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3acpjbrt69-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3a3z77rbtr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bl1ad5cebc-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mryv4o4a65-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5slrudlwvl-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ku3w5n3v3s-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\4d9syes1o1-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cl55pwr8m2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bfmtxdkmau-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\yqy0p2slv8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9xjbd90pum-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ynrou0j9wp-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vlmc3mpa11-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\saw9qvldx9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\72yl2f98w4-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8we9295egb-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\Attendan.07746122.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\refint\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\ref\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.runtime.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Humanizer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\bundle\AttendanceBlazorWeb.styles.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\projectbundle\AttendanceBlazorWeb.bundle.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\0l4kn04azx-{0}-khy4lop6wu-khy4lop6wu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pg4aq1t3c6-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pdm4ygya65-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\siy2dqz6tu-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\klt6e5l78m-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cb5nb07v4a-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dbb10hsu97-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\oqdzu4r2ms-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9uk4plabzn-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vi9ez7vjum-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5emqq28acq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\h9xl2jpfab-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\39sy9x9v20-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\t94fz6q053-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xst0z8xm0s-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\feijpohhha-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8mbw3b9x10-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\g7gbw9ac1s-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\qw57i6duh5-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\y6yl01qvol-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\7om3d8xccv-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\os4selj6ti-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9pze1gaspn-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\opw1w8dlk8-{0}-keugtjm085-keugtjm085.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\n520l0omx0-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\m63kgocwhd-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\uqi15rcjlb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dgxvshbmoo-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ebr4ss4p03-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ryf91o587h-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\gzdifnlkqq-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3acpjbrt69-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3a3z77rbtr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bl1ad5cebc-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mryv4o4a65-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5slrudlwvl-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ku3w5n3v3s-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\4d9syes1o1-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cl55pwr8m2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bfmtxdkmau-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\yqy0p2slv8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9xjbd90pum-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ynrou0j9wp-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vlmc3mpa11-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\saw9qvldx9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\72yl2f98w4-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8we9295egb-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\Attendan.07746122.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\refint\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\ref\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.runtime.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.exe
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.runtimeconfig.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Dapper.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Humanizer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\bundle\AttendanceBlazorWeb.styles.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\projectbundle\AttendanceBlazorWeb.bundle.scp.css
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\0l4kn04azx-{0}-khy4lop6wu-khy4lop6wu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pg4aq1t3c6-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pdm4ygya65-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\siy2dqz6tu-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\klt6e5l78m-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cb5nb07v4a-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dbb10hsu97-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\oqdzu4r2ms-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9uk4plabzn-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vi9ez7vjum-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5emqq28acq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\h9xl2jpfab-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\39sy9x9v20-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\t94fz6q053-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xst0z8xm0s-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\feijpohhha-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8mbw3b9x10-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\g7gbw9ac1s-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\qw57i6duh5-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\y6yl01qvol-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\7om3d8xccv-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\os4selj6ti-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9pze1gaspn-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\opw1w8dlk8-{0}-keugtjm085-keugtjm085.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\n520l0omx0-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\m63kgocwhd-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\uqi15rcjlb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dgxvshbmoo-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ebr4ss4p03-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ryf91o587h-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\gzdifnlkqq-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3acpjbrt69-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3a3z77rbtr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bl1ad5cebc-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mryv4o4a65-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5slrudlwvl-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ku3w5n3v3s-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\4d9syes1o1-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cl55pwr8m2-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bfmtxdkmau-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\yqy0p2slv8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9xjbd90pum-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ynrou0j9wp-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vlmc3mpa11-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\saw9qvldx9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\72yl2f98w4-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8we9295egb-{0}-73kba2rgeg-73kba2rgeg.gz
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\Attendan.07746122.Up2Date
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\refint\AttendanceBlazorWeb.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.genruntimeconfig.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\AttendanceBlazorWeb\obj\Debug\net9.0\ref\AttendanceBlazorWeb.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.Development.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\appsettings.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.runtime.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.staticwebassets.endpoints.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.exe
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.deps.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.runtimeconfig.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\AttendanceBlazorWeb.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Core.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Azure.Identity.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Dapper.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Humanizer.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.ClientModel.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.CodeDom.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Domain.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\bin\Debug\net9.0\Framework.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.AssemblyReference.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfoInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.AssemblyInfo.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.csproj.CoreCompileInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.sourcelink.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\bundle\AttendanceBlazorWeb.styles.css
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\scopedcss\projectbundle\AttendanceBlazorWeb.bundle.scp.css
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\0l4kn04azx-{0}-khy4lop6wu-khy4lop6wu.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pg4aq1t3c6-{0}-t1cqhe9u97-t1cqhe9u97.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\pdm4ygya65-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\siy2dqz6tu-{0}-sejl45xvog-sejl45xvog.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\klt6e5l78m-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cb5nb07v4a-{0}-xvp3kq03qx-xvp3kq03qx.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dbb10hsu97-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\oqdzu4r2ms-{0}-22vffe00uq-22vffe00uq.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9uk4plabzn-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vi9ez7vjum-{0}-qesaa3a1fm-qesaa3a1fm.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5emqq28acq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\h9xl2jpfab-{0}-tmc1g35s3z-tmc1g35s3z.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\39sy9x9v20-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\t94fz6q053-{0}-rxsg74s51o-rxsg74s51o.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\xst0z8xm0s-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\feijpohhha-{0}-q9ht133ko3-q9ht133ko3.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8mbw3b9x10-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\g7gbw9ac1s-{0}-gye83jo8yx-gye83jo8yx.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\qw57i6duh5-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\y6yl01qvol-{0}-wl58j5mj3v-wl58j5mj3v.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\7om3d8xccv-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\os4selj6ti-{0}-d4r6k3f320-d4r6k3f320.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9pze1gaspn-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\opw1w8dlk8-{0}-keugtjm085-keugtjm085.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\n520l0omx0-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\m63kgocwhd-{0}-zub09dkrxp-zub09dkrxp.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\uqi15rcjlb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\dgxvshbmoo-{0}-43atpzeawx-43atpzeawx.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ebr4ss4p03-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ryf91o587h-{0}-ynyaa8k90p-ynyaa8k90p.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\gzdifnlkqq-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3acpjbrt69-{0}-c63t5i9ira-c63t5i9ira.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\3a3z77rbtr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bl1ad5cebc-{0}-4094rpi4f9-4094rpi4f9.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\mryv4o4a65-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\5slrudlwvl-{0}-hd3gran6i8-hd3gran6i8.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ku3w5n3v3s-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\4d9syes1o1-{0}-ltid2c489k-ltid2c489k.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\cl55pwr8m2-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\bfmtxdkmau-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\yqy0p2slv8-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\9xjbd90pum-{0}-u9q1upor1n-u9q1upor1n.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\ynrou0j9wp-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\vlmc3mpa11-{0}-4d85u1mtcx-4d85u1mtcx.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\saw9qvldx9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\72yl2f98w4-{0}-73kba2rgeg-73kba2rgeg.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\compressed\8we9295egb-{0}-73kba2rgeg-73kba2rgeg.gz
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.development.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\swae.build.ex.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\Attendan.07746122.Up2Date
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\refint\AttendanceBlazorWeb.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\AttendanceBlazorWeb.genruntimeconfig.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\AttendanceBlazorWeb\obj\Debug\net9.0\ref\AttendanceBlazorWeb.dll

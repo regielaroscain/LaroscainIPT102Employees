@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #0f1117;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a, .btn-link {
+    color: #a78bfa;
+    transition: color 0.2s ease;
+}
+
+a:hover, .btn-link:hover {
+    color: #c4b5fd;
+}
+
+/* Buttons */
+.btn-primary {
+    color: #fff;
+    background: linear-gradient(135deg, #7c3aed, #4f46e5);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 0.5rem 1.25rem;
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.4);
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #6d28d9, #4338ca);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.55);
+    transform: translateY(-1px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(124, 58, 237, 0.4);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #e2e8f0;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35);
+    transition: all 0.2s ease;
+}
+
+.btn-danger:hover {
+    box-shadow: 0 6px 20px rgba(220, 38, 38, 0.5);
+    transform: translateY(-1px);
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.15rem rgba(139, 92, 246, 0.45);
+    outline: none;
+}
+
+/* Cards */
+.card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #e2e8f0;
+}
+
+.card-header {
+    background: rgba(139, 92, 246, 0.1);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 16px 16px 0 0 !important;
+    font-weight: 600;
+    color: #c4b5fd;
+}
+
+/* Forms */
+.form-control, .form-select {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(139, 92, 246, 0.6);
+    color: #f1f5f9;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-label {
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Tables */
+.table {
+    color: #e2e8f0;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.table thead th {
+    background: rgba(139, 92, 246, 0.12);
+    color: #a78bfa;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+    padding: 0.85rem 1rem;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background 0.15s ease;
+}
+
+.table tbody tr:hover {
+    background: rgba(139, 92, 246, 0.08);
+}
+
+.table tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #f1f5f9;
+    font-weight: 700;
+}
+
+h1 {
+    background: linear-gradient(90deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h1:focus {
+    outline: none;
+}
+
+/* Content area */
+.content {
+    padding-top: 1.5rem;
+}
+
+/* Validation */
+.valid.modified:not([type=checkbox]) {
+    outline: 1px solid #34d399;
+    border-color: #34d399;
+}
+
+.invalid {
+    outline: 1px solid #f87171;
+    border-color: #f87171;
+}
+
+.validation-message {
+    color: #f87171;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+}
+
+/* Badges */
+.badge {
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    padding: 0.3em 0.65em;
+}
+
+.badge.bg-primary {
+    background: linear-gradient(135deg, #7c3aed, #4f46e5) !important;
+}
+
+.badge.bg-success {
+    background: linear-gradient(135deg, #059669, #047857) !important;
+}
+
+/* Alerts */
+.alert {
+    border-radius: 12px;
+    border: none;
+    font-weight: 500;
+}
+
+.alert-info {
+    background: rgba(96, 165, 250, 0.12);
+    color: #93c5fd;
+    border-left: 3px solid #60a5fa;
+}
+
+.alert-success {
+    background: rgba(52, 211, 153, 0.12);
+    color: #6ee7b7;
+    border-left: 3px solid #34d399;
+}
+
+.alert-danger {
+    background: rgba(248, 113, 113, 0.12);
+    color: #fca5a5;
+    border-left: 3px solid #f87171;
+}
+
+.alert-warning {
+    background: rgba(251, 191, 36, 0.12);
+    color: #fcd34d;
+    border-left: 3px solid #fbbf24;
+}
+
+/* Blazor error */
+.blazor-error-boundary {
+    background: linear-gradient(90deg, rgba(124, 58, 237, 0.9), rgba(79, 70, 229, 0.9));
+    padding: 1rem 1rem 1rem 3.7rem;
+    color: white;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+    .blazor-error-boundary::after {
+        content: "An error has occurred."
+    }
+
+.darker-border-checkbox.form-check-input {
+    border-color: rgba(139, 92, 246, 0.5);
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.form-check-input:checked {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: #475569;
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.35);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(139, 92, 246, 0.55);
+}

@@ -1,0 +1,83 @@
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\bin\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\BendoySolutionIPT102\Domain\obj\Debug\net9.0\ref\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPTBLAZZOR\Domain\obj\Debug\net9.0\ref\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT\IPTBLAZZOR\Domain\obj\Debug\net9.0\ref\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\IPTBLAZZOR\Domain\obj\Debug\net9.0\ref\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\bin\Debug\net9.0\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Database\BendoySolutionIPT102WPFBLAZOR\Domain\obj\Debug\net9.0\ref\Domain.dll
+D:\Database\LaroscainEmployeeSolution\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Database\LaroscainEmployeeSolution\Domain\bin\Debug\net9.0\Domain.dll
+D:\Database\LaroscainEmployeeSolution\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.dll
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Database\LaroscainEmployeeSolution\Domain\obj\Debug\net9.0\ref\Domain.dll
+D:\Database\Backup\LaroscainIPT102Employees\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Database\Backup\LaroscainIPT102Employees\Domain\bin\Debug\net9.0\Domain.dll
+D:\Database\Backup\LaroscainIPT102Employees\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.dll
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Database\Backup\LaroscainIPT102Employees\Domain\obj\Debug\net9.0\ref\Domain.dll

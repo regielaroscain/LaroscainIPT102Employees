@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Attendance] (Table)
+       [dbo].[AddAttendance] (Procedure)
+       [dbo].[DeleteAttendance] (Procedure)
+       [dbo].[GetAllAttendance] (Procedure)
+       [dbo].[SearchAttendance] (Procedure)
+       [dbo].[UpdateAttendance] (Procedure)
+
+** Supporting actions
